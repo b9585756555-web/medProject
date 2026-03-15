@@ -1,0 +1,99 @@
+@keyframes bounce3d {
+  0%,
+  100% {
+    transform: translateY(0) rotateX(0deg);
+  }
+  50% {
+    transform: translateY(-25px) rotateX(360deg);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes shine {
+  0% {
+    text-shadow:
+      0 0 10px #fff,
+      0 0 20px #fff;
+  }
+  50% {
+    text-shadow:
+      0 0 20px #fffa,
+      0 0 30px #fff;
+  }
+  100% {
+    text-shadow:
+      0 0 10px #fff,
+      0 0 20px #fff;
+  }
+}
+
+.loadingWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(270deg, #ff6a00, #6a11cb, #2575fc, #ff0000);
+  background-size: 800% 800%;
+  animation: gradientShift 15s ease infinite;
+  font-family: "Arial", sans-serif;
+}
+
+.loader {
+  display: flex;
+  gap: 12px;
+  font-size: 3rem;
+  font-weight: bold;
+  color: white;
+}
+
+.loader span {
+  display: inline-block;
+  animation:
+    bounce3d 1.5s infinite,
+    shine 1.5s infinite;
+}
+
+.loader span:nth-child(1) {
+  animation-delay: 0s;
+}
+.loader span:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.loader span:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.loader span:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.loader span:nth-child(5) {
+  animation-delay: 0.4s;
+}
+.loader span:nth-child(6) {
+  animation-delay: 0.5s;
+}
+.loader span:nth-child(7) {
+  animation-delay: 0.6s;
+}
+.loader span:nth-child(8) {
+  animation-delay: 0.7s;
+}
+.loader span:nth-child(9) {
+  animation-delay: 0.8s;
+}
+.loader span:nth-child(10) {
+  animation-delay: 0.9s;
+}
+.loader span:nth-child(11) {
+  animation-delay: 1s;
+}
